@@ -1,5 +1,5 @@
- <div align="center">
-  <img src="banner.png" width="100%" alt="Hemali Chaudhari GitHub Banner">
+<div align="center">
+  <img src="Hemali%20Chaudhari.png" width="100%" alt="Hemali Chaudhari Banner">
 </div>
 
 # Hi there, I'm Hemali Chaudhari! 👋
